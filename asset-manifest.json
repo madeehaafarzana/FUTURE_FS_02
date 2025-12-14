@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FUTURE_FS_02/static/css/main.3b71cc2a.css",
+    "main.js": "/FUTURE_FS_02/static/js/main.783bef42.js",
+    "static/js/453.5b485b77.chunk.js": "/FUTURE_FS_02/static/js/453.5b485b77.chunk.js",
+    "index.html": "/FUTURE_FS_02/index.html",
+    "main.3b71cc2a.css.map": "/FUTURE_FS_02/static/css/main.3b71cc2a.css.map",
+    "main.783bef42.js.map": "/FUTURE_FS_02/static/js/main.783bef42.js.map",
+    "453.5b485b77.chunk.js.map": "/FUTURE_FS_02/static/js/453.5b485b77.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.783bef42.js"
+  ]
+}
